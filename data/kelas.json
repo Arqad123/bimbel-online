@@ -1,0 +1,36 @@
+[
+  {
+    "kode": "MTK",
+    "nama": "Matematika UTBK",
+    "ket": "Kak Rina",
+    "sesi": [
+      "Aljabar",
+      "Fungsi",
+      "Barisan",
+      "Peluang",
+      "Try out"
+    ]
+  },
+  {
+    "kode": "ING",
+    "nama": "Bahasa Inggris",
+    "ket": "Mr. Fadil",
+    "sesi": [
+      "Reading",
+      "Grammar",
+      "Vocabulary",
+      "Try out"
+    ]
+  },
+  {
+    "kode": "PU",
+    "nama": "Penalaran Umum",
+    "ket": "Kak Dian",
+    "sesi": [
+      "Logika",
+      "Analitik",
+      "Kuantitatif",
+      "Try out"
+    ]
+  }
+]
